@@ -7,7 +7,7 @@ interactions:
     response:
       body:
         string:
-          '{"status":"ok","message-type":"work-list","message-version":"1.0.0","message":{"facets":{},"total-results":5558,"items":[{"DOI":"10.1038\/s42256-024-00832-8","author":[{"given":"Andres","family":"M.
+          '{"status":"ok","message-type":"work-list","message-version":"1.0.0","message":{"facets":{},"total-results":5569,"items":[{"DOI":"10.1038\/s42256-024-00832-8","author":[{"given":"Andres","family":"M.
           Bran","sequence":"first","affiliation":[]},{"given":"Sam","family":"Cox","sequence":"additional","affiliation":[]},{"ORCID":"http:\/\/orcid.org\/0000-0003-0310-0851","authenticated-orcid":false,"given":"Oliver","family":"Schilter","sequence":"additional","affiliation":[]},{"given":"Carlo","family":"Baldassari","sequence":"additional","affiliation":[]},{"ORCID":"http:\/\/orcid.org\/0000-0002-6647-3965","authenticated-orcid":false,"given":"Andrew
           D.","family":"White","sequence":"additional","affiliation":[]},{"ORCID":"http:\/\/orcid.org\/0000-0003-3046-6576","authenticated-orcid":false,"given":"Philippe","family":"Schwaller","sequence":"additional","affiliation":[]}],"title":["Augmenting
           large language models with chemistry tools"]}],"items-per-page":1,"query":{"start-index":0,"search-terms":null}}}'
@@ -24,11 +24,11 @@ interactions:
         Content-Encoding:
           - gzip
         Content-Length:
-          - "450"
+          - "451"
         Content-Type:
           - application/json
         Date:
-          - Fri, 30 Aug 2024 00:06:39 GMT
+          - Wed, 04 Sep 2024 22:52:25 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Vary:
@@ -64,7 +64,7 @@ interactions:
           "2161337138", "name": "Sam Cox"}, {"authorId": "1820929773", "name": "Oliver
           Schilter"}, {"authorId": "2251414370", "name": "Carlo Baldassari"}, {"authorId":
           "2150199535", "name": "Andrew D. White"}, {"authorId": "1379965853", "name":
-          "P. Schwaller"}], "matchScore": 181.12164}]}
+          "P. Schwaller"}], "matchScore": 181.10751}]}
 
           '
       headers:
@@ -77,27 +77,27 @@ interactions:
         Content-Type:
           - application/json
         Date:
-          - Fri, 30 Aug 2024 00:06:39 GMT
+          - Wed, 04 Sep 2024 22:52:25 GMT
         Via:
-          - 1.1 0af050b863ec46156a524df4e5d86692.cloudfront.net (CloudFront)
+          - 1.1 6d77342eb60c8ea96903996368766612.cloudfront.net (CloudFront)
         X-Amz-Cf-Id:
-          - PuhKI1MYJ4RHifAS0ycRfLllMsjmdE709IIytHT8CF5MmYeAbkAGgw==
+          - S6x8f0DO8iApl_ckPhU9_t1oPg9SxrZeUerK8DIT1DmlW5wMGkFhLQ==
         X-Amz-Cf-Pop:
-          - IAD55-P4
+          - SFO53-C1
         X-Cache:
           - Miss from cloudfront
         x-amz-apigw-id:
-          - dS76WEOZvHcEBGg=
+          - dmiqgG8FPHcEQag=
         x-amzn-Remapped-Connection:
           - keep-alive
         x-amzn-Remapped-Content-Length:
           - "684"
         x-amzn-Remapped-Date:
-          - Fri, 30 Aug 2024 00:06:39 GMT
+          - Wed, 04 Sep 2024 22:52:25 GMT
         x-amzn-Remapped-Server:
           - gunicorn
         x-amzn-RequestId:
-          - 522c1ef9-f92d-4add-8683-21125e0d7dac
+          - db084384-127d-4c64-bde2-9688907e8236
       status:
         code: 200
         message: OK
@@ -122,97 +122,7 @@ interactions:
         Content-Type:
           - text/plain;charset=utf-8
         Date:
-          - Fri, 30 Aug 2024 00:06:40 GMT
-        Server:
-          - Jetty(9.4.40.v20210413)
-        Transfer-Encoding:
-          - chunked
-        permissions-policy:
-          - interest-cohort=()
-        x-api-pool:
-          - plus
-        x-rate-limit-interval:
-          - 1s
-        x-rate-limit-limit:
-          - "150"
-        x-ratelimit-interval:
-          - 1s
-        x-ratelimit-limit:
-          - "150"
-      status:
-        code: 404
-        message: Not Found
-  - request:
-      body: null
-      headers: {}
-      method: GET
-      uri: https://api.semanticscholar.org/graph/v1/paper/search/match?query=Augmenting+large+language+models+with+chemistry+tools&fields=externalIds,title
-    response:
-      body:
-        string:
-          '{"data": [{"paperId": "354dcdebf3f8b5feeed5c62090e0bc1f0c28db06", "externalIds":
-          {"DBLP": "journals/natmi/BranCSBWS24", "ArXiv": "2304.05376", "PubMedCentral":
-          "11116106", "DOI": "10.1038/s42256-024-00832-8", "CorpusId": 258059792, "PubMed":
-          "38799228"}, "title": "Augmenting large language models with chemistry tools",
-          "matchScore": 181.12164}]}
-
-          '
-      headers:
-        Access-Control-Allow-Origin:
-          - "*"
-        Connection:
-          - keep-alive
-        Content-Length:
-          - "348"
-        Content-Type:
-          - application/json
-        Date:
-          - Fri, 30 Aug 2024 00:06:40 GMT
-        Via:
-          - 1.1 305fa1d7f9df4e42edba1bba6d0ebb56.cloudfront.net (CloudFront)
-        X-Amz-Cf-Id:
-          - HbTLD0HxuCJYhZpK4YLAMv0gCn6-kYFcO2JKJuWSW682ZPXA91hdqw==
-        X-Amz-Cf-Pop:
-          - IAD55-P4
-        X-Cache:
-          - Miss from cloudfront
-        x-amz-apigw-id:
-          - dS76nGj7vHcEq3A=
-        x-amzn-Remapped-Connection:
-          - keep-alive
-        x-amzn-Remapped-Content-Length:
-          - "348"
-        x-amzn-Remapped-Date:
-          - Fri, 30 Aug 2024 00:06:40 GMT
-        x-amzn-Remapped-Server:
-          - gunicorn
-        x-amzn-RequestId:
-          - 752b2d7c-8b51-4c80-8750-add64be344f5
-      status:
-        code: 200
-        message: OK
-  - request:
-      body: null
-      headers: {}
-      method: GET
-      uri: https://api.crossref.org/works/10.48550%2FarXiv.2304.05376/transform/application/x-bibtex
-    response:
-      body:
-        string: Resource not found.
-      headers:
-        Access-Control-Allow-Headers:
-          - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
-            Accept-Ranges, Cache-Control
-        Access-Control-Allow-Origin:
-          - "*"
-        Access-Control-Expose-Headers:
-          - Link
-        Connection:
-          - close
-        Content-Type:
-          - text/plain;charset=utf-8
-        Date:
-          - Fri, 30 Aug 2024 00:06:41 GMT
+          - Wed, 04 Sep 2024 22:52:26 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Transfer-Encoding:
@@ -240,7 +150,7 @@ interactions:
     response:
       body:
         string:
-          '{"status":"ok","message-type":"work-list","message-version":"1.0.0","message":{"facets":{},"total-results":2292457,"items":[{"DOI":"10.1038\/s42256-024-00832-8","title":["Augmenting
+          '{"status":"ok","message-type":"work-list","message-version":"1.0.0","message":{"facets":{},"total-results":2296021,"items":[{"DOI":"10.1038\/s42256-024-00832-8","title":["Augmenting
           large language models with chemistry tools"]}],"items-per-page":1,"query":{"start-index":0,"search-terms":null}}}'
       headers:
         Access-Control-Allow-Headers:
@@ -255,7 +165,7 @@ interactions:
         Content-Type:
           - application/json
         Date:
-          - Fri, 30 Aug 2024 00:06:41 GMT
+          - Wed, 04 Sep 2024 22:52:26 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Transfer-Encoding:
@@ -287,7 +197,7 @@ interactions:
           {"DBLP": "journals/natmi/BranCSBWS24", "ArXiv": "2304.05376", "PubMedCentral":
           "11116106", "DOI": "10.1038/s42256-024-00832-8", "CorpusId": 258059792, "PubMed":
           "38799228"}, "title": "Augmenting large language models with chemistry tools",
-          "matchScore": 175.31604}]}
+          "matchScore": 179.37169}]}
 
           '
       headers:
@@ -300,27 +210,27 @@ interactions:
         Content-Type:
           - application/json
         Date:
-          - Fri, 30 Aug 2024 00:06:42 GMT
+          - Wed, 04 Sep 2024 22:52:27 GMT
         Via:
-          - 1.1 f1dd5bd4f4b31b158b9e826b6e013cda.cloudfront.net (CloudFront)
+          - 1.1 c4f3ed9d980b0f0938aa71b835d9bf96.cloudfront.net (CloudFront)
         X-Amz-Cf-Id:
-          - xyuHHLMt63KBqox_vmb3DuJPNrHnADlIq7rVcKkDPYDClKK9zw6MVA==
+          - EVPvfs10icErl-1VEGg4mhfSdPk4tKxIm4LWdGr0e18AkJl9l_aNMA==
         X-Amz-Cf-Pop:
-          - IAD55-P4
+          - SFO53-C1
         X-Cache:
           - Miss from cloudfront
         x-amz-apigw-id:
-          - dS764HC9PHcERcw=
+          - dmiqrHAjPHcEDvw=
         x-amzn-Remapped-Connection:
           - keep-alive
         x-amzn-Remapped-Content-Length:
           - "348"
         x-amzn-Remapped-Date:
-          - Fri, 30 Aug 2024 00:06:42 GMT
+          - Wed, 04 Sep 2024 22:52:27 GMT
         x-amzn-Remapped-Server:
           - gunicorn
         x-amzn-RequestId:
-          - 8cd4fe8e-6087-4460-b58f-49e8487405ab
+          - 31d8dee3-bbf4-4742-9a8e-9262ee6cae1c
       status:
         code: 200
         message: OK
@@ -345,7 +255,7 @@ interactions:
         Content-Type:
           - text/plain;charset=utf-8
         Date:
-          - Fri, 30 Aug 2024 00:06:43 GMT
+          - Wed, 04 Sep 2024 22:52:27 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Transfer-Encoding:
@@ -373,7 +283,7 @@ interactions:
     response:
       body:
         string:
-          '{"status":"ok","message-type":"work-list","message-version":"1.0.0","message":{"facets":{},"total-results":2292457,"items":[{"DOI":"10.1038\/s42256-024-00832-8","title":["Augmenting
+          '{"status":"ok","message-type":"work-list","message-version":"1.0.0","message":{"facets":{},"total-results":2296021,"items":[{"DOI":"10.1038\/s42256-024-00832-8","title":["Augmenting
           large language models with chemistry tools"]}],"items-per-page":1,"query":{"start-index":0,"search-terms":null}}}'
       headers:
         Access-Control-Allow-Headers:
@@ -388,7 +298,7 @@ interactions:
         Content-Type:
           - application/json
         Date:
-          - Fri, 30 Aug 2024 00:06:44 GMT
+          - Wed, 04 Sep 2024 22:52:28 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Transfer-Encoding:
@@ -405,6 +315,142 @@ interactions:
           - 1s
         x-ratelimit-limit:
           - "150"
+      status:
+        code: 200
+        message: OK
+  - request:
+      body: null
+      headers: {}
+      method: GET
+      uri: https://api.semanticscholar.org/graph/v1/paper/search/match?query=Augmenting+large+language+models+with+chemistry+tools&fields=externalIds,title
+    response:
+      body:
+        string:
+          '{"data": [{"paperId": "354dcdebf3f8b5feeed5c62090e0bc1f0c28db06", "externalIds":
+          {"DBLP": "journals/natmi/BranCSBWS24", "ArXiv": "2304.05376", "PubMedCentral":
+          "11116106", "DOI": "10.1038/s42256-024-00832-8", "CorpusId": 258059792, "PubMed":
+          "38799228"}, "title": "Augmenting large language models with chemistry tools",
+          "matchScore": 179.37169}]}
+
+          '
+      headers:
+        Access-Control-Allow-Origin:
+          - "*"
+        Connection:
+          - keep-alive
+        Content-Length:
+          - "348"
+        Content-Type:
+          - application/json
+        Date:
+          - Wed, 04 Sep 2024 22:52:28 GMT
+        Via:
+          - 1.1 c601f966b37ebf3a1ddf28f033b35904.cloudfront.net (CloudFront)
+        X-Amz-Cf-Id:
+          - aV2mXR534hFnOezRa1OFwmQerAi-1sIArtaSvuLnUGPew4iXGyKiKg==
+        X-Amz-Cf-Pop:
+          - SFO53-C1
+        X-Cache:
+          - Miss from cloudfront
+        x-amz-apigw-id:
+          - dmiq5GCIPHcEVVg=
+        x-amzn-Remapped-Connection:
+          - keep-alive
+        x-amzn-Remapped-Content-Length:
+          - "348"
+        x-amzn-Remapped-Date:
+          - Wed, 04 Sep 2024 22:52:28 GMT
+        x-amzn-Remapped-Server:
+          - gunicorn
+        x-amzn-RequestId:
+          - 01bb6719-ec46-4883-919a-7be57eeacf69
+      status:
+        code: 200
+        message: OK
+  - request:
+      body: null
+      headers: {}
+      method: GET
+      uri: https://api.crossref.org/works/10.48550%2FarXiv.2304.05376/transform/application/x-bibtex
+    response:
+      body:
+        string: Resource not found.
+      headers:
+        Access-Control-Allow-Headers:
+          - X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language,
+            Accept-Ranges, Cache-Control
+        Access-Control-Allow-Origin:
+          - "*"
+        Access-Control-Expose-Headers:
+          - Link
+        Connection:
+          - close
+        Content-Type:
+          - text/plain;charset=utf-8
+        Date:
+          - Wed, 04 Sep 2024 22:52:28 GMT
+        Server:
+          - Jetty(9.4.40.v20210413)
+        Transfer-Encoding:
+          - chunked
+        permissions-policy:
+          - interest-cohort=()
+        x-api-pool:
+          - plus
+        x-rate-limit-interval:
+          - 1s
+        x-rate-limit-limit:
+          - "150"
+        x-ratelimit-interval:
+          - 1s
+        x-ratelimit-limit:
+          - "150"
+      status:
+        code: 404
+        message: Not Found
+  - request:
+      body: null
+      headers: {}
+      method: GET
+      uri: https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s40278-023-41815-2?fields=externalIds,title
+    response:
+      body:
+        string:
+          '{"paperId": "e0d2719e49ad216f98ed640864cdacd1c20f53e6", "externalIds":
+          {"DOI": "10.1007/s40278-023-41815-2", "CorpusId": 259225376}, "title": "Convalescent-anti-sars-cov-2-plasma/immune-globulin"}
+
+          '
+      headers:
+        Access-Control-Allow-Origin:
+          - "*"
+        Connection:
+          - keep-alive
+        Content-Length:
+          - "197"
+        Content-Type:
+          - application/json
+        Date:
+          - Wed, 04 Sep 2024 22:52:28 GMT
+        Via:
+          - 1.1 61770d955dae13eda6e8f1b3baae4d1e.cloudfront.net (CloudFront)
+        X-Amz-Cf-Id:
+          - 4EO6_Ro68exBcBX-IIzKbAc59Rv2xew-yk0bgPsMyPGLoCDVi6vu0Q==
+        X-Amz-Cf-Pop:
+          - SFO53-C1
+        X-Cache:
+          - Miss from cloudfront
+        x-amz-apigw-id:
+          - dmirCETbPHcEZ1w=
+        x-amzn-Remapped-Connection:
+          - keep-alive
+        x-amzn-Remapped-Content-Length:
+          - "197"
+        x-amzn-Remapped-Date:
+          - Wed, 04 Sep 2024 22:52:28 GMT
+        x-amzn-Remapped-Server:
+          - gunicorn
+        x-amzn-RequestId:
+          - 6eeeafbe-a4fe-4345-8839-162c2990ce23
       status:
         code: 200
         message: OK
@@ -443,7 +489,7 @@ interactions:
         Content-Type:
           - application/json
         Date:
-          - Fri, 30 Aug 2024 00:06:44 GMT
+          - Wed, 04 Sep 2024 22:52:28 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Vary:
@@ -460,52 +506,6 @@ interactions:
           - 1s
         x-ratelimit-limit:
           - "150"
-      status:
-        code: 200
-        message: OK
-  - request:
-      body: null
-      headers: {}
-      method: GET
-      uri: https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s40278-023-41815-2?fields=externalIds,title
-    response:
-      body:
-        string:
-          '{"paperId": "e0d2719e49ad216f98ed640864cdacd1c20f53e6", "externalIds":
-          {"DOI": "10.1007/s40278-023-41815-2", "CorpusId": 259225376}, "title": "Convalescent-anti-sars-cov-2-plasma/immune-globulin"}
-
-          '
-      headers:
-        Access-Control-Allow-Origin:
-          - "*"
-        Connection:
-          - keep-alive
-        Content-Length:
-          - "197"
-        Content-Type:
-          - application/json
-        Date:
-          - Fri, 30 Aug 2024 00:06:44 GMT
-        Via:
-          - 1.1 8e6324c5a68bac8fd8e6eead6a5b73f2.cloudfront.net (CloudFront)
-        X-Amz-Cf-Id:
-          - c_foZPMqTJQ7onQtUUhb2fUaL5iifOtIaOrGHCEvmPDdlIyAYn33gA==
-        X-Amz-Cf-Pop:
-          - IAD55-P4
-        X-Cache:
-          - Miss from cloudfront
-        x-amz-apigw-id:
-          - dS77PGPbvHcEDuw=
-        x-amzn-Remapped-Connection:
-          - keep-alive
-        x-amzn-Remapped-Content-Length:
-          - "197"
-        x-amzn-Remapped-Date:
-          - Fri, 30 Aug 2024 00:06:44 GMT
-        x-amzn-Remapped-Server:
-          - gunicorn
-        x-amzn-RequestId:
-          - f4311aac-8a64-4ce9-9221-452525e4552f
       status:
         code: 200
         message: OK
@@ -532,7 +532,7 @@ interactions:
         Connection:
           - close
         Date:
-          - Fri, 30 Aug 2024 00:06:44 GMT
+          - Wed, 04 Sep 2024 22:52:29 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Transfer-Encoding:
@@ -575,7 +575,7 @@ interactions:
         Connection:
           - close
         Date:
-          - Fri, 30 Aug 2024 00:06:44 GMT
+          - Wed, 04 Sep 2024 22:52:29 GMT
         Server:
           - Jetty(9.4.40.v20210413)
         Transfer-Encoding:
